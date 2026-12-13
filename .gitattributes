@@ -1,0 +1,7 @@
+/RyDot.exe binary
+/preview.png binary
+/LICENSE.txt -text
+/README.md text eol=lf
+/SHA256SUMS.txt text eol=lf
+/.gitignore text eol=lf
+/.gitattributes text eol=lf
